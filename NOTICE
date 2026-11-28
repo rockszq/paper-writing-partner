@@ -2,14 +2,21 @@ paper-writing-partner
 Copyright 2026 rockszq
 https://github.com/rockszq/paper-writing-partner
 
-This product is licensed under the Apache License, Version 2.0.
-See the LICENSE file for the full text.
+This project is licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International license
+(CC BY-NC-SA 4.0). The full license text is in the LICENSE file.
 
-Redistribution requirements (Apache-2.0, section 4):
+NonCommercial: you may use, modify, and share this project for personal
+study, research, and other non-commercial purposes. Commercial use
+requires a separate written license from the author. To request one, open
+an issue at the repository URL above.
 
-1. Keep this NOTICE file and the copyright notice in the source files.
-2. State the changes if you modify any file: add a prominent notice in the
-   changed file saying that you changed it.
-3. Keep the LICENSE file with any copy or derivative work.
+Attribution: any use must give appropriate credit, provide a link to the
+license, and indicate if changes were made.
 
-SPDX-License-Identifier: Apache-2.0
+ShareAlike: if you remix, transform, or build upon this project, you must
+distribute your contributions under the same CC BY-NC-SA 4.0 license.
+
+No warranties are given. See the LICENSE file for the full terms.
+
+SPDX-License-Identifier: CC-BY-NC-SA-4.0

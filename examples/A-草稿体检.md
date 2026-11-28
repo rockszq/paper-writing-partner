@@ -1,6 +1,6 @@
 <!--
 Copyright 2026 rockszq
-SPDX-License-Identifier: Apache-2.0
+SPDX-License-Identifier: CC-BY-NC-SA-4.0
 -->
 
 # 示例 A｜草稿体检

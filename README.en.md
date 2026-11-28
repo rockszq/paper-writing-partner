@@ -1,6 +1,6 @@
 <!--
 Copyright 2026 rockszq
-SPDX-License-Identifier: Apache-2.0
+SPDX-License-Identifier: CC-BY-NC-SA-4.0
 -->
 
 # Paper Writing Partner
@@ -113,4 +113,8 @@ Every turn must end with a reconciliation block and a handoff block:
 
 ## License
 
-Apache-2.0, see `LICENSE` and `NOTICE`.
+CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike).
+
+- Personal study and academic research may use, modify, and redistribute this project with attribution and an indication of changes; derivatives must use the same license.
+- Commercial use requires a separate written license from the author; open an issue in this repository to request one.
+- Full terms are in `LICENSE`; attribution and licensing notes are in `NOTICE`.

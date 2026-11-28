@@ -1,6 +1,6 @@
 <!--
 Copyright 2026 rockszq
-SPDX-License-Identifier: Apache-2.0
+SPDX-License-Identifier: CC-BY-NC-SA-4.0
 -->
 
 # 论文写作搭档
@@ -113,4 +113,8 @@ SPDX-License-Identifier: Apache-2.0
 
 ## 许可
 
-Apache-2.0，见 `LICENSE` 与 `NOTICE`。
+CC BY-NC-SA 4.0（署名-非商业性使用-相同方式共享）。
+
+- 个人学习、学术研究可自由使用、修改与分发，但须署名并注明是否修改，衍生作品沿用同一协议。
+- 商业使用须另行取得作者的书面授权，可在仓库提交 issue 联系。
+- 全文见 `LICENSE`，署名与授权说明见 `NOTICE`。

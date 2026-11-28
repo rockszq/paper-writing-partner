@@ -1,6 +1,6 @@
 <!--
 Copyright 2026 rockszq
-SPDX-License-Identifier: Apache-2.0
+SPDX-License-Identifier: CC-BY-NC-SA-4.0
 -->
 
 # 论文写作搭档（提示词卡片集）

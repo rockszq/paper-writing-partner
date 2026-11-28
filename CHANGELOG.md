@@ -1,11 +1,18 @@
 <!--
 Copyright 2026 rockszq
-SPDX-License-Identifier: Apache-2.0
+SPDX-License-Identifier: CC-BY-NC-SA-4.0
 -->
 
 # 变更记录
 
 仅记录影响规则或交付结构的变更；规则全文以 `论文写作搭档.md` 为准。
+
+## 许可切换（不改规则语义）
+
+- 许可从 Apache-2.0 改为 CC BY-NC-SA 4.0：非商用可自由使用、修改、分发但须署名，衍生作品沿用同一协议，商用须另行取得书面授权。
+- `LICENSE` 换为 SPDX 官方原文（170 行，md5 277261f4…）；`NOTICE` 重写为 CC 条款与商用授权入口；两份 README 许可节同步。
+- 全部 10 个带版权头的文件 SPDX 标识改为 `CC-BY-NC-SA-4.0`；规则卡内容与结构未变。
+- 未新增或改动任何规则条款；“去 AI 味不等于规避 AI 检测”的边界维持原表述。
 
 ## 改名（不改规则语义）
 
