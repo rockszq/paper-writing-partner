@@ -7,7 +7,7 @@ from pathlib import Path
 skill_dir = Path(__file__).resolve().parent.parent
 cards = skill_dir / "references" / "cards.md"
 repo_root = skill_dir.parent.parent
-source = repo_root / "\u8bba\u6587\u53bbAI\u5473\u63d0\u793a\u8bcd.md"
+source = repo_root / "\u8bba\u6587\u5199\u4f5c\u642d\u6863.md"
 
 checks = []
 

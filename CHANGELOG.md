@@ -5,12 +5,19 @@ SPDX-License-Identifier: Apache-2.0
 
 # 变更记录
 
-仅记录影响规则或交付结构的变更；规则全文以 `论文去AI味提示词.md` 为准。
+仅记录影响规则或交付结构的变更；规则全文以 `论文写作搭档.md` 为准。
+
+## 改名（不改规则语义）
+
+- 仓库名 `paper-deai-prompt` 改为 `paper-writing-partner`；GitHub 旧地址自动跳转到新地址。
+- 主文件 `论文去AI味提示词.md` 改为 `论文写作搭档.md`；规则卡内容未变。
+- skill 自检脚本的源文件名、两份 README 的安装地址与维护说明、NOTICE 的项目名与链接全部同步。
+- CHANGELOG 历史节中的旧名保留原文，作为当时决策的记录，不改写历史。
 
 ## SKILL 化（不改规则语义）
 
 - 新增 `skill/paper-writing-partner/`：SKILL.md 作精简路由（frontmatter 含触发描述与 agent_created），`references/cards.md` 为提示词卡片唯一全文副本，`scripts/selftest.py` 校验结构与双源一致。
-- 规则卡仍以根目录 `论文去AI味提示词.md` 为准；副本由校验脚本保证同步，避免双源漂移。
+- 规则卡仍以根目录 `论文写作搭档.md` 为准；副本由校验脚本保证同步，避免双源漂移。
 - 本机经 skillctl add 安装进 `.skills-src` 单源仓，四工具（WorkBuddy／Qoder／OpenCode／DSH）均已链接；normalize-eol 消除 CRLF 警告后 verify 为 0 error / 0 warning。
 - 中英 README 快速开始拆为“安装为 Skill（含可复制给 AI 的安装指令）”与“手动粘贴卡片”两条路径；装好后用自然语言触发。
 

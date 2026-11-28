@@ -43,7 +43,7 @@ Installation requires no command line. Copy the entire block below to the AI ass
 
 ```text
 Please install the "Paper Writing Partner" Skill:
-1. Obtain the skill/paper-writing-partner directory from https://github.com/rockszq/paper-deai-prompt (clone the repo, or download the ZIP and take that directory).
+1. Obtain the skill/paper-writing-partner directory from https://github.com/rockszq/paper-writing-partner (clone the repo, or download the ZIP and take that directory).
 2. Place it in my skills directory: ~/.workbuddy/skills/paper-writing-partner for WorkBuddy; the equivalent skills directory for other tools. If I use a skillctl single-source repo, use "skillctl add paper-writing-partner --from <path>" and link it to each tool instead.
 3. After installation, run skill/paper-writing-partner/scripts/selftest.py and report the result and how to trigger the skill.
 ```
@@ -82,7 +82,7 @@ The state card can be started with only the core block. When a field is a prereq
 
 ### Maintenance
 
-After editing `论文去AI味提示词.md`, copy the new file to `skill/paper-writing-partner/references/cards.md` and run `python skill/paper-writing-partner/scripts/selftest.py`. The script checks fence pairing, the 14 cards, corner brackets, and whether the two copies match.
+After editing `论文写作搭档.md`, copy the new file to `skill/paper-writing-partner/references/cards.md` and run `python skill/paper-writing-partner/scripts/selftest.py`. The script checks fence pairing, the 14 cards, corner brackets, and whether the two copies match.
 
 ## Handoff and IDs
 

@@ -43,7 +43,7 @@ SPDX-License-Identifier: Apache-2.0
 
 ```text
 请帮我安装“论文写作搭档”Skill：
-1. 从 https://github.com/rockszq/paper-deai-prompt 获取 skill/paper-writing-partner 目录（git clone 仓库，或下载 ZIP 后取该目录）。
+1. 从 https://github.com/rockszq/paper-writing-partner 获取 skill/paper-writing-partner 目录（git clone 仓库，或下载 ZIP 后取该目录）。
 2. 把它放到我的 Skill 目录：WorkBuddy 为 ~/.workbuddy/skills/paper-writing-partner；其他工具放到各自的 skills 目录。若我使用 skillctl 单源仓，请改用 skillctl add paper-writing-partner --from <该目录路径> 并链接到各工具。
 3. 安装后运行 skill/paper-writing-partner/scripts/selftest.py 自检，告诉我结果和触发方式。
 ```
@@ -82,7 +82,7 @@ SPDX-License-Identifier: Apache-2.0
 
 ### 维护提示
 
-改动 `论文去AI味提示词.md` 后，把新文件复制到 `skill/paper-writing-partner/references/cards.md`，再运行 `python skill/paper-writing-partner/scripts/selftest.py`。脚本会检查围栏配对、14 张卡片、直角引号与两处副本是否一致。
+改动 `论文写作搭档.md` 后，把新文件复制到 `skill/paper-writing-partner/references/cards.md`，再运行 `python skill/paper-writing-partner/scripts/selftest.py`。脚本会检查围栏配对、14 张卡片、直角引号与两处副本是否一致。
 
 ## 交接与编号
 
