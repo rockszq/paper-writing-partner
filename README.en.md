@@ -23,7 +23,7 @@ De-AI writing is one sub-goal (Mode A + §3 writing card + §7 deprecated criter
 - Fact boundaries: no generating or completing references, data, pages, or norms; external verification belongs to the author, AI only checks internal consistency.
 - Authority layers: the state card holds author decisions, source materials hold facts, the body text is the object under review, and AI suggestions are not decisions.
 - Evidence status: three provenance grades (source-supported / author-confirmed / reasoned inference), separate from the [to verify] / Q pending-decision dimension.
-- State ledger: state card + reconciliation block + handoff block + material IDs form the cross-turn source of truth and audit trail.
+- State ledger: state card + reconciliation block + handoff block + AI use disclosure record + material IDs form the cross-turn source of truth and audit trail.
 - Six modes: A draft check, B adversarial review, C argument audit, D1 targeted rewrite, D2 new paragraph, E literature search (off by default).
 - Loading governance: layered cards, one authoritative location per rule, references must be loaded, to control context bloat and rule drift.
 
@@ -44,11 +44,11 @@ Installation requires no command line. Copy the entire block below to the AI ass
 ```text
 Please install the "Paper Writing Partner" Skill:
 1. Obtain the skill/paper-writing-partner directory from https://github.com/rockszq/paper-writing-partner (clone the repo, or download the ZIP and take that directory).
-2. Place it in my skills directory: ~/.workbuddy/skills/paper-writing-partner for WorkBuddy; the equivalent skills directory for other tools. If I use a skillctl single-source repo, use "skillctl add paper-writing-partner --from <path>" and link it to each tool instead.
+2. Place it in the Skill/skills directory your current tool expects (paths differ by tool; follow that tool's convention). If you are unsure where that is, or your tool has no Skill mechanism, say so and we will use the manual card-pasting option instead.
 3. After installation, run skill/paper-writing-partner/scripts/selftest.py and report the result and how to trigger the skill.
 ```
 
-Manual equivalent: download the repo, copy the whole `skill/paper-writing-partner` folder into your tool's skills directory, then reopen the conversation.
+Manual equivalent: download the repo, copy the whole `skill/paper-writing-partner` folder into the skills directory your tool expects, then reopen the conversation. If your setup uses a single-source skill repo manager (for example skillctl), you can also attach the folder through its install command and link it to each tool.
 
 After installation, just describe the task in plain language. The AI loads the rule cards automatically; nothing needs to be pasted:
 
@@ -86,9 +86,10 @@ After editing `论文写作搭档.md`, copy the new file to `skill/paper-writing
 
 ## Handoff and IDs
 
-Every turn must end with a reconciliation block and a handoff block:
+Every turn must end with a reconciliation block, a handoff block, and an AI use disclosure record (the last only when output may enter the paper):
 
 - The reconciliation block records pending items (added / closed / abandoned); the handoff block records changed locations, ID changes, and affected claims.
+- The AI use disclosure record logs the tool, model, date, mode, AI output, and the author's adoption for the turn, for institutional disclosure summaries before submission; it assigns no Q/T IDs, and tools or models that cannot be confirmed are written as "unconfirmed / not provided".
 - Both share the Q/T pending-item ID space. Turn IDs (format R20261128-01), body locations, and claim IDs keep their original identifiers and are not assigned Q/T numbers.
 - When the state card has no "next available ID" field, use temporary IDs T### this turn; close them only after the author assigns official IDs.
 - Material pointer IDs follow §5: temporary M01, M02... for the current turn; cross-turn references require a stable file identifier or an author-confirmed ID.
