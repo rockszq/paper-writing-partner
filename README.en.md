@@ -64,7 +64,17 @@ Other things you can say directly:
 - Draft a new paragraph at the end of section two arguing that ...
 - Find and verify these references (the AI will ask before enabling Mode E)
 
-### Option 2: No install, paste cards manually
+### Option 2: No install, send the repo link to the AI (no pasting)
+
+If your AI tool does not support Skills, or you prefer not to install anything, send it this line; it will first read `FOR-AI.md` at the repo root and follow its instructions to fetch the rule text and start working:
+
+```text
+Please read FOR-AI.md in https://github.com/rockszq/paper-writing-partner and assist me with my paper following its instructions.
+```
+
+Note: `FOR-AI.md` is the AI-facing entry document (in Chinese, since the rule text is Chinese). It contains fetch paths for the full rule text, a fallback when fetching fails, and the startup procedure. If the AI has no web access, it should say so and ask you to paste the full text of 《论文写作搭档.md》.
+
+### Option 3: Paste cards manually
 
 Paste the following cards into each turn; load the rest on demand. Every cross-reference target must be present in the current context. See §0 for the single authoritative location of each rule.
 
